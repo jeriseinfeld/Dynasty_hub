@@ -77,22 +77,41 @@ td.bench{color:var(--muted)}
 #sun:checked ~ main .rb{display:block}
 :root:has(#sun:checked){--bg:#FFF6D6;--surface:#FFFFFF;--ink:#3A2A4D;--muted:#7A6A8A;--line:#F2D98A;--accent:#FF8AAE;--accent-ink:#3A2A4D;--bar:#FFB347;--lock:#FFEBB0;--heat:255,138,174}
 @media (prefers-color-scheme: dark){:root:has(#sun:checked){--bg:#2B1D45;--surface:#3A2A5C;--ink:#FFF3C4;--muted:#D8C5F0;--line:#5B4585;--accent:#FFD23F;--accent-ink:#2B1D45;--bar:#FF8AAE;--lock:#3F2E66;--heat:255,138,174}}
-#tf-kevin:checked ~ .logwrap tr.tx:not(.m-kevin){display:none}
-#tf-nick:checked ~ .logwrap tr.tx:not(.m-nick){display:none}
-#tf-brian:checked ~ .logwrap tr.tx:not(.m-brian){display:none}
-#tf-devin:checked ~ .logwrap tr.tx:not(.m-devin){display:none}
-#tf-eric:checked ~ .logwrap tr.tx:not(.m-eric){display:none}
-#tf-rodney:checked ~ .logwrap tr.tx:not(.m-rodney){display:none}
-#tf-chad:checked ~ .logwrap tr.tx:not(.m-chad){display:none}
-#tf-ferras:checked ~ .logwrap tr.tx:not(.m-ferras){display:none}
-#tf-lilkev:checked ~ .logwrap tr.tx:not(.m-lilkev){display:none}
-#tf-salah:checked ~ .logwrap tr.tx:not(.m-salah){display:none}
-#tf-jimmy:checked ~ .logwrap tr.tx:not(.m-jimmy){display:none}
-#tf-triples:checked ~ .logwrap tr.tx:not(.m-triples){display:none}
-#tf-all:checked ~ .tfl label[for="tf-all"],#tf-kevin:checked ~ .tfl label[for="tf-kevin"],#tf-nick:checked ~ .tfl label[for="tf-nick"],#tf-brian:checked ~ .tfl label[for="tf-brian"],#tf-devin:checked ~ .tfl label[for="tf-devin"],#tf-eric:checked ~ .tfl label[for="tf-eric"],#tf-rodney:checked ~ .tfl label[for="tf-rodney"],#tf-chad:checked ~ .tfl label[for="tf-chad"],#tf-ferras:checked ~ .tfl label[for="tf-ferras"],#tf-lilkev:checked ~ .tfl label[for="tf-lilkev"],#tf-salah:checked ~ .tfl label[for="tf-salah"],#tf-jimmy:checked ~ .tfl label[for="tf-jimmy"],#tf-triples:checked ~ .tfl label[for="tf-triples"]{background:var(--accent);color:var(--accent-ink)}
 .tfl{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px}
 .tfl label{padding:4px 12px;border:1px solid var(--line);border-radius:999px;background:var(--surface);font-size:14px;font-weight:600;cursor:pointer}
-.log td{vertical-align:top}
+svg.sp{display:block}
+svg.sp rect.l{fill:var(--bar)}
+svg.sp rect.w{fill:var(--accent)}
+#tf-kevin:checked ~ .logwrap .tl:not(.m-kevin){display:none}
+#tf-nick:checked ~ .logwrap .tl:not(.m-nick){display:none}
+#tf-brian:checked ~ .logwrap .tl:not(.m-brian){display:none}
+#tf-devin:checked ~ .logwrap .tl:not(.m-devin){display:none}
+#tf-eric:checked ~ .logwrap .tl:not(.m-eric){display:none}
+#tf-rodney:checked ~ .logwrap .tl:not(.m-rodney){display:none}
+#tf-chad:checked ~ .logwrap .tl:not(.m-chad){display:none}
+#tf-ferras:checked ~ .logwrap .tl:not(.m-ferras){display:none}
+#tf-lilkev:checked ~ .logwrap .tl:not(.m-lilkev){display:none}
+#tf-salah:checked ~ .logwrap .tl:not(.m-salah){display:none}
+#tf-jimmy:checked ~ .logwrap .tl:not(.m-jimmy){display:none}
+#tf-triples:checked ~ .logwrap .tl:not(.m-triples){display:none}
+#tf-all:checked ~ .tfl label[for="tf-all"],#tf-kevin:checked ~ .tfl label[for="tf-kevin"],#tf-nick:checked ~ .tfl label[for="tf-nick"],#tf-brian:checked ~ .tfl label[for="tf-brian"],#tf-devin:checked ~ .tfl label[for="tf-devin"],#tf-eric:checked ~ .tfl label[for="tf-eric"],#tf-rodney:checked ~ .tfl label[for="tf-rodney"],#tf-chad:checked ~ .tfl label[for="tf-chad"],#tf-ferras:checked ~ .tfl label[for="tf-ferras"],#tf-lilkev:checked ~ .tfl label[for="tf-lilkev"],#tf-salah:checked ~ .tfl label[for="tf-salah"],#tf-jimmy:checked ~ .tfl label[for="tf-jimmy"],#tf-triples:checked ~ .tfl label[for="tf-triples"]{background:var(--accent);color:var(--accent-ink)}
+.panel{display:none}
+#t-race:checked ~ main #p-race,#t-stats:checked ~ main #p-stats,#t-trends:checked ~ main #p-trends,#t-awards:checked ~ main #p-awards,#t-trades:checked ~ main #p-trades,#t-league:checked ~ main #p-league{display:block}
+.tabs label{flex:none;padding:5px 14px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font-size:14px;font-weight:600;cursor:pointer}
+#t-race:checked ~ main .tabs label[for="t-race"],#t-stats:checked ~ main .tabs label[for="t-stats"],#t-trends:checked ~ main .tabs label[for="t-trends"],#t-awards:checked ~ main .tabs label[for="t-awards"],#t-trades:checked ~ main .tabs label[for="t-trades"],#t-league:checked ~ main .tabs label[for="t-league"]{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.jump{font-size:14px;color:var(--muted);margin:10px 0 0}
+.jump a{color:var(--ink);font-weight:600;margin-right:12px}
+.logwrap{max-height:460px;overflow-y:auto;border:1px solid var(--line);border-radius:6px;background:var(--surface)}
+details.tl summary{display:flex;gap:10px;align-items:baseline;padding:9px 12px;cursor:pointer;list-style:none;border-top:1px solid var(--line);font-size:14px}
+details.tl:first-child summary{border-top:0}
+details.tl summary::-webkit-details-marker{display:none}
+.tl-d{flex:none;width:90px;color:var(--muted)}
+.tl-p{flex:1}
+.tl-n{flex:none;color:var(--muted);font-size:12px}
+details.tl[open] summary{background:var(--lock)}
+details.tl div{padding:4px 12px 12px 112px;font-size:13px;line-height:1.5;background:var(--lock)}
+.tfl{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px}
+.tfl label{padding:4px 12px;border:1px solid var(--line);border-radius:999px;background:var(--surface);font-size:14px;font-weight:600;cursor:pointer}
 details.tr summary{cursor:pointer;list-style:none}
 details.tr summary::-webkit-details-marker{display:none}
 details.tr summary::after{content:" \24D8";color:var(--muted);font-size:12px;font-weight:400}
@@ -119,6 +138,30 @@ details.tr div{white-space:normal;width:250px;font-size:12px;color:var(--muted);
 .g small{color:var(--muted);display:block}
 .g b{font-weight:600}
 ul.plain{margin:0;padding:0;list-style:none;border:1px solid var(--line);background:var(--surface);border-radius:6px}
+ul.plain li{padding:10px 14px;border-top:1px solid var(--line);font-size:15px}
+ul.plain li:first-child{border-top:0}
+td.wrap{white-space:normal;min-width:220px;text-align:left}
+footer{margin-top:36px;font-size:13px;color:var(--muted)}
+</style>
+</head>
+<body>
+<input type="checkbox" id="sun" class="sw" aria-label="Sunshine mode">
+<input type="radio" name="tab" id="t-race" class="sw" checked=""><input type="radio" name="tab" id="t-stats" class="sw"><input type="radio" name="tab" id="t-trends" class="sw"><input type="radio" name="tab" id="t-awards" class="sw"><input type="radio" name="tab" id="t-trades" class="sw"><input type="radio" name="tab" id="t-league" class="sw">
+<main>
+  <nav class="tabs" aria-label="Sections"><label for="t-race">Race</label><label for="t-stats">Stats</label><label for="t-trends">Trends</label><label for="t-awards">Awards</label><label for="t-trades">Trades</label><label for="t-league">League</label></nav>
+  <label class="tog" for="sun"><span class="knob"></span><span class="gl">Switch to sunshine mode ☀️</span><span class="sn">Back to doom and gloom 🌧️</span></label>
+  <h1><span class="gl">Rookie pick order</span><span class="sn">The Grand Rebuild Rankings</span></h1>
+  <div class="rb"></div>
+    <div class="panel" id="p-race">
+  <p class="lede" id="lede"><span class="gl">Standings through week 14. Team Dsnipes earned the first pick the hard way, by being the worst. Picks 7–12 get filled in after the playoffs.</span><span class="sn">Standings through week 14. Team Dsnipes is playing the long game and has locked up the first pick. Picks 7–12 get filled in after the playoffs, where the rest of you can try your best.</span></p>
+  <p class="rules"><span class="gl">Picks 1–6 go to the six teams that missed the playoffs, worst max points first. Yes, being bad gets rewarded here. Max points means each week’s best possible lineup, bench included, so nobody can hide behind “I didn’t know he was out.” Picks 7–12 go in reverse playoff finish, so the champion picks last.</span><span class="sn">Picks 1–6 go to the six teams on the sunny side of the rebuild, lowest season max points first. Max points means each week’s best possible lineup, bench included, which proves the commitment to the plan. Picks 7–12 go in reverse playoff finish, so the champion picks last.</span></p><ol class="board" id="board"><li class="row first"><div class="pick">1</div><div><div class="name">Team Dsnipes</div><div class="sub"><span class="gl">Scored 1169.78 and left 389.76 on the table</span><span class="sn">Scored 1169.78, generously donated 389.76 to the future</span></div><div class="track"><div class="fill" style="width:NaN%"></div></div></div><div class="pf">1559.54</div></li><li class="row"><div class="pick">2</div><div><div class="name">I Smell Like Beef</div><div class="sub"><span class="gl">Scored 1528.54 and left 387.78 on the table</span><span class="sn">Scored 1528.54, generously donated 387.78 to the future</span></div><div class="track"><div class="fill" style="width:NaN%"></div></div></div><div class="pf">1916.32</div></li><li class="row"><div class="pick">3</div><div><div class="name">No Bix</div><div class="sub"><span class="gl">Scored 1800.76 and left 240.28 on the table</span><span class="sn">Scored 1800.76, generously donated 240.28 to the future</span></div><div class="track"><div class="fill" style="width:NaN%"></div></div></div><div class="pf">2041.04</div></li><li class="row"><div class="pick">4</div><div><div class="name">The Woke Agenda 3.0</div><div class="sub"><span class="gl">Scored 1793.80 and left 290.90 on the table</span><span class="sn">Scored 1793.80, generously donated 290.90 to the future</span></div><div class="track"><div class="fill" style="width:NaN%"></div></div></div><div class="pf">2084.70</div></li><li class="row"><div class="pick">5</div><div><div class="name">Chad OchoFinko</div><div class="sub"><span class="gl">Scored 1896.02 and left 203.76 on the table</span><span class="sn">Scored 1896.02, generously donated 203.76 to the future</span></div><div class="track"><div class="fill" style="width:NaN%"></div></div></div><div class="pf">2099.78</div></li><li class="row"><div class="pick">6</div><div><div class="name">Scotts Tots</div><div class="sub"><span class="gl">Scored 2126.14 and left 373.66 on the table</span><span class="sn">Scored 2126.14, generously donated 373.66 to the future</span></div><div class="track"><div class="fill" style="width:NaN%"></div></div></div><div class="pf">2499.80</div></li><li class="locked"><strong>Picks 7–12</strong><p>Decided by playoff finish: the champion gets 12, the runner-up 11, and so on down to the first team out at 7. In the playoffs:</p><div class="chips"><span class="chip">The Reigning Champion</span><span class="chip">Joe Beninati</span><span class="chip">The Treylon Burks’s</span><span class="chip">Da Mighty Mighty DanJones</span><span class="chip">The First Champion</span><span class="chip">Dicker? ihardlyknowher!</span></div></li><li class="locked"><strong>Compensatory pick</strong><p>Goes to the consolation bracket winner and is made at the end of the draft. Decided in week 17.</p></li></ol>
+<p class="jump">Jump to: <a href="#brackets">Playoff bracket</a> <a href="#race">Pick race</a> <a href="#picks">Who owns the picks</a></p>
+  <h2 id="brackets"><span class="gl">Playoff bracket</span><span class="sn">The bracket for the non-tankers</span></h2>
+  <p class="note" style="margin:0 0 12px"><span class="gl">Winners bracket. Winning is punished here: the champion picks last.</span><span class="sn">Winners bracket. Whoever wins gets the last pick and a very nice trophy.</span></p>
+  <div id="bw"><div class="bk"><div class="col c1"><div class="ch">Round 1, week 15</div><div class="mb"><div class="m"><small>Game 1</small><div class="t"><span>The Treylon Burks’s</span><em></em></div><div class="t"><span>The First Champion</span><em></em></div></div><div class="m"><small>Game 2</small><div class="t"><span>The Reigning Champion</span><em></em></div><div class="t"><span>Joe Beninati</span><em></em></div></div></div></div><div class="col c2"><div class="ch">Round 2, week 16</div><div class="mb"><div class="m"><small>Game 3</small><div class="t"><span>Dicker? ihardlyknowher!</span><em></em></div><div class="t tbd"><span>Round 1 winner</span><em></em></div></div><div class="m"><small>Game 4</small><div class="t"><span>Da Mighty Mighty DanJones</span><em></em></div><div class="t tbd"><span>Round 1 winner</span><em></em></div></div></div><div class="ex"><div class="m"><small>Fifth place</small><div class="t tbd"><span>Round 1 loser</span><em></em></div><div class="t tbd"><span>Round 1 loser</span><em></em></div></div></div></div><div class="col c3"><div class="ch">Round 3, week 17</div><div class="mb"><div class="m fin"><small>Championship</small><div class="t tbd"><span>Winner of game 3</span><em></em></div><div class="t tbd"><span>Winner of game 4</span><em></em></div></div></div><div class="ex"><div class="m"><small>Third place</small><div class="t tbd"><span>Loser of game 3</span><em></em></div><div class="t tbd"><span>Loser of game 4</span><em></em></div></div></div></div></div><p class="note">Lines show how round 2 feeds the final. The bracket reseeds after round 1: the top remaining seed plays the lowest remaining seed.</p></div>
+  <h2><span class="gl">Consolation bracket (a.k.a. the toilet bowl)</span><span class="sn">The Tank Tournament</span></h2>
+  <p class="note" style="margin:0 0 12px"><span class="gl">The winner of the consolation final gets the compensatory pick at the end of the draft. You finally get to win something.</span><span class="sn">The winner of the consolation final earns the compensatory pick at the end of the draft. Tank hard, win here, profit twice.</span>
+  </p><div id="bl"><div class="bk"><div class="col c1"><div class="ch">Round 1, week 15</div><div class="mb"><div class="m"><small>Game 1</small><div class="t"><span>The Woke Agenda 3.0</span><em></em></div><div class="t"><span>I Smell Like Beef</span><em></em></div></div><div class="m"><small>Game 2</small><div class="t"><span>Team Dssolid var(--line);background:var(--surface);border-radius:6px}
 ul.plain li{padding:10px 14px;border-top:1px solid var(--line);font-size:15px}
 ul.plain li:first-child{border-top:0}
 td.wrap{white-space:normal;min-width:220px;text-align:left}
